@@ -6,6 +6,8 @@ Can we improve the 372-vertex construction by keeping its outer layers and rebui
 
 [Proof and reproduction instructions](verification/README.md) · [Verification archive](cage-3-14-verification.zip) · [Search report](progress.md) · [Search code and logs](cage-3-14-search.zip) · [Checksums](SHA256SUMS)
 
+The [public LTS Wiki research note](https://wiki.lefttosolve.com/api/knowledge/insights/c21e3532d98d5c218762) records both results as an unverified obstacle. Its SHA-256 digest identifies the verification archive in this directory. The linked record is available as JSON.
+
 ## Results
 
 Let R be the 372-vertex graph in [Exoo and Kolokolnikov, arXiv:2611.09000v2](https://arxiv.org/abs/2611.09000v2). Use the final zero-based numbering of Appendix C. Let H be the subgraph induced by the 288 vertices whose labels modulo 186 are at least 42.
