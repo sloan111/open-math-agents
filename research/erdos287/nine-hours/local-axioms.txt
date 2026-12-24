@@ -1,0 +1,1 @@
+'OMA.R_Erdos287_erdos_287_R1_H2_R3.main' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+38..277 all missing-site residue checks and exact reciprocal mass passed.
+All 12949 pairs give overlapping ranges and top valuation one for both primes.
+Final row cofactor bound 9628 passes the 38-prime projection.
+Final row cofactor bound 9630 passes the 38-prime projection.
+The checks use the archived primality verification and the integral comparison in Section 2.

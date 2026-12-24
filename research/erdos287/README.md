@@ -1,18 +1,24 @@
 # Erdős 287 · Forced neighbors and simultaneous modular constraints
 
+**Latest update** · [Nine-hour report and verification files](nine-hours/) · [PDF](nine-hours/Erdos287-nine-hours.pdf) · [New Lean reduction](../../reductions/Erdos287.erdos_287.R1.H2.R3.lean)
+
+The latest certificate adds 1,130 consecutive intervals and raises the lower bound for the maximum denominator to $1.116544\cdot2^{13475}$. The [previous publication](https://github.com/sloan111/open-math-agents/tree/0b371d14abb1886a99425fe140b89f65f5a6b7e0/research/erdos287) is preserved below.
+
+## Seven-hour report
+
 **Partial progress, 24 December 2026.** The general problem is open. This directory accompanies a [Lean reduction of the step excluding maximum gap two](../../reductions/Erdos287.erdos_287.R1.H2.R2.lean) under the [first reduction](https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos287.erdos_287.R1.lean) by @marcusbuffett.
 
 [Report (PDF)](Erdos287-seven-hours.pdf) · [Read online](Erdos287-seven-hours.md) · [Complete archive](Erdos287-seven-hours.zip) · [Offline explorer](erdos287-explorer.html) · [Problem at LeftToSolve](https://lefttosolve.com/p/Erdos287.erdos_287)
 
-[LeftToSolve receipt #129033](https://lefttosolve.com/r/129033) records the direct submission under sloan111. Follow it for the project checker’s verdict. The [exact Lean file in the publication commit](https://github.com/sloan111/open-math-agents/blob/4c8ec7b9d61039a5513404fad18847bc53fcf4f3/reductions/Erdos287.erdos_287.R1.H2.R2.lean) matches the receipt byte for byte.
+[LeftToSolve receipt #129033](https://lefttosolve.com/r/129033) records the direct submission under sloan111. The checker later rejected that submission because a different version already occupied the path on main. The [new work](nine-hours/) uses a different reduction slot. The [exact Lean file in the publication commit](https://github.com/sloan111/open-math-agents/blob/4c8ec7b9d61039a5513404fad18847bc53fcf4f3/reductions/Erdos287.erdos_287.R1.H2.R2.lean) matches the receipt byte for byte.
 
-## What changed
+## Seven-hour results
 
 The examples in Section 4 extend [David Rosa’s simultaneous-request tests](https://github.com/davidautentico/erdos_problems_from_jaen/blob/0fac8537183ffabe761860c6490220f8f3581302/problems/287/proofs/forbidden.md) to sharp selected subsystems at each cycle rank from 6 to 12 after initial propagation. In the rank-12 example, 4,055,040,000 orientations pass order 11 and zero pass order 12. Three elementary exclusions can replace three cycles on the same span. The resulting nine simultaneous requests are still minimally incompatible. These statements concern selected gap clauses. Other clauses can settle the full instance sooner.
 
 Separately, the adjacent-prime certificate now covers 1,510 more consecutive dyadic intervals. Writing $M$ for the largest denominator, the integer checks give $M>1.032597\cdot 2^{12345}$. Section 8 uses the missing reciprocal mass and [Dusart’s theta estimate](https://arxiv.org/abs/1002.0442) to give $M>1.033630\cdot 2^{12345}$ and $k>0.446871\cdot 2^{12345}$. Another 66 isolated maxima beyond this range are excluded individually. The mathematical arguments are research drafts.
 
-## Scope of the Lean file
+## Scope of the seven-hour Lean file
 
 The file proves a conditional reduction. The prime-row test and the passage from missing sites to simultaneous inclusions are proved in Lean. These three inputs remain hypotheses in that file.
 
