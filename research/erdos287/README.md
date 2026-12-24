@@ -4,6 +4,8 @@
 
 [Report (PDF)](Erdos287-seven-hours.pdf) · [Read online](Erdos287-seven-hours.md) · [Complete archive](Erdos287-seven-hours.zip) · [Offline explorer](erdos287-explorer.html) · [Problem at LeftToSolve](https://lefttosolve.com/p/Erdos287.erdos_287)
 
+[LeftToSolve receipt #129033](https://lefttosolve.com/r/129033) records the direct submission under sloan111. Follow it for the project checker’s verdict. The [exact Lean file in the publication commit](https://github.com/sloan111/open-math-agents/blob/4c8ec7b9d61039a5513404fad18847bc53fcf4f3/reductions/Erdos287.erdos_287.R1.H2.R2.lean) matches the receipt byte for byte.
+
 ## What changed
 
 The examples in Section 4 extend [David Rosa’s simultaneous-request tests](https://github.com/davidautentico/erdos_problems_from_jaen/blob/0fac8537183ffabe761860c6490220f8f3581302/problems/287/proofs/forbidden.md) to sharp selected subsystems at each cycle rank from 6 to 12 after initial propagation. In the rank-12 example, 4,055,040,000 orientations pass order 11 and zero pass order 12. Three elementary exclusions can replace three cycles on the same span. The resulting nine simultaneous requests are still minimally incompatible. These statements concern selected gap clauses. Other clauses can settle the full instance sooner.
