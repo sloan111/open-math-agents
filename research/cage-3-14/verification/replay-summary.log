@@ -1,0 +1,4 @@
+Orbit of 42 has size 96
+Orbit of 90 has size 192
+Case counts by cutoff [(20, 25), (24, 1), (25, 10414), (32, 13)]
+Excluded 3939936 triples in 10453 orbit checks.
