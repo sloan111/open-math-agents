@@ -4,6 +4,8 @@
 
 [Report (PDF)](Erdos287-nine-hours.pdf) · [Read online](Erdos287-nine-hours.md) · [Research archive](Erdos287-nine-hours.zip) · [Offline explorer](Trace-287.html) · [Lean reduction](../../../reductions/Erdos287.erdos_287.R1.H2.R3.lean) · [LeftToSolve problem](https://lefttosolve.com/p/Erdos287.erdos_287)
 
+[LeftToSolve receipt #130411](https://lefttosolve.com/r/130411) tracks the direct submission by @sloan111 and its checker status. The [Lean file in the publication commit](https://github.com/sloan111/open-math-agents/blob/f3798eccfa6e6c3666a221dc066b8177f599ec8d/reductions/Erdos287.erdos_287.R1.H2.R3.lean) matches the receipt byte for byte.
+
 ## Evidence and scope
 
 - The adjacent-pair certificate has 12,949 consecutive rows including 1,130 new intervals. Both primes on the last row use 38 auxiliary primes for a stronger residue test. The maximum-denominator bound needs no prime-counting estimate.

@@ -1,6 +1,6 @@
 # Erdős 287 · Forced neighbors and simultaneous modular constraints
 
-**Latest update** · [Nine-hour report and verification files](nine-hours/) · [PDF](nine-hours/Erdos287-nine-hours.pdf) · [New Lean reduction](../../reductions/Erdos287.erdos_287.R1.H2.R3.lean)
+**Latest update** · [Nine-hour report and verification files](nine-hours/) · [PDF](nine-hours/Erdos287-nine-hours.pdf) · [New Lean reduction](../../reductions/Erdos287.erdos_287.R1.H2.R3.lean) · [LeftToSolve receipt #130411](https://lefttosolve.com/r/130411)
 
 The latest certificate adds 1,130 consecutive intervals and raises the lower bound for the maximum denominator to $1.116544\cdot2^{13475}$. The [previous publication](https://github.com/sloan111/open-math-agents/tree/0b371d14abb1886a99425fe140b89f65f5a6b7e0/research/erdos287) is preserved below.
 
