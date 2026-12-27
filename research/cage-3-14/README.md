@@ -2,6 +2,8 @@
 
 **Partial results for [Left to Solve cage-3-14](https://lefttosolve.com/cs/p/cage-3-14) · 24 December 2026**
 
+**26 December 2026** · [Three further restrictions and verification archives](second-search/README.md) cover local changes, symmetry and paired cycles.
+
 Can we improve the 372-vertex construction by keeping its outer layers and rebuilding everything else? The calculations here rule this out even after three more vertices are removed from those layers. The general problem remains open.
 
 [Proof and reproduction instructions](verification/README.md) · [Verification archive](cage-3-14-verification.zip) · [Search report](progress.md) · [Search code and logs](cage-3-14-search.zip) · [Checksums](SHA256SUMS)
